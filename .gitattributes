@@ -1,0 +1,3 @@
+# CAD 原图按二进制处理，避免任何文本化差异尝试损坏文件
+*.dwg binary
+*.dxf binary
