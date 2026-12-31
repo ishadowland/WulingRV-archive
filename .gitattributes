@@ -2,3 +2,9 @@
 *.dwg binary
 *.dxf binary
 *.rar binary
+
+# 3D 替换件模型按二进制处理
+*.3mf binary
+*.stl binary
+*.step binary
+*.stp binary
