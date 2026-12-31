@@ -8,3 +8,9 @@
 *.stl binary
 *.step binary
 *.stp binary
+
+# 办公文档按二进制处理（内部为 ZIP/XML 容器）
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.xlsx binary
